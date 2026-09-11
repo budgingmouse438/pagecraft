@@ -1,0 +1,4 @@
+node_modules/
+.pagecraft/
+test-output/
+*.log
