@@ -13,7 +13,7 @@
   "dependencies": {
     "@babel/parser": "^7.28.0",
     "@babel/traverse": "^7.28.0",
-    "parse5": "^7.3.0",
+    "parse5": "^8.1.1",
     "playwright": "^1.55.0",
     "postcss": "^8.5.0"
   }
